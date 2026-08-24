@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+#new-book-btn {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+#library {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.book-card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 220px;
+}
+
+.book-card button {
+    margin-top: 10px;
+}
+
+dialog {
+    padding: 25px;
+}
+
+#book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#book-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#book-form button {
+    padding: 8px;
+}
